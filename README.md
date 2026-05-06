@@ -1,6 +1,10 @@
-# FlowBoard App Landing Page
+<div align="center">
+  <img src="images/flowboard-white-icon.png" width="100" alt="FlowBoard Icon">
+  <h1>FlowBoard Landing Page</h1>
+  <p>Advanced Habit Tracker for Daily Growth.</p>
+</div>
 
-![FlowBoard Logo](images/flowboard-white-icon.png)
+![FlowBoard Website Screenshot](images/screenshot.png)
 
 FlowBoard is an advanced mobile application designed to help users build, track, and maintain positive daily habits. This repository contains the source code for the official FlowBoard landing page and website.
 
