@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowBoard | Advanced Habit Tracker for Daily Growth</title>
+    <meta name="description" content="Master your habits, track progress, and build lifetime momentum with FlowBoard. The ultimate dark-themed advanced habit tracker for iOS and Android.">
+    <meta name="keywords" content="habit tracker, daily habits, progress tracker, productivity app, FlowBoard, dark mode tracker, self-improvement">
+    <meta name="author" content="FlowBoard">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://flowboard.app/">
+    <meta property="og:title" content="FlowBoard | Advanced Habit Tracker">
+    <meta property="og:description" content="Master your habits, track progress, and build lifetime momentum with FlowBoard.">
+    <meta property="og:image" content="https://flowboard.app/images/flowboard-white-icon.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://flowboard.app/">
+    <meta property="twitter:title" content="FlowBoard | Advanced Habit Tracker">
+    <meta property="twitter:description" content="Master your habits, track progress, and build lifetime momentum with FlowBoard.">
+    <meta property="twitter:image" content="https://flowboard.app/images/flowboard-white-icon.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="images/favicon/site.webmanifest" />
+    <meta name="theme-color" content="#0A140E">
+
+    <link rel="canonical" href="https://flowboard.app/">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div id="loader"><img src="images/flowboard-white-icon.png" alt="Loading"></div>
+    <div class="bg-glow top-left"></div>
+    <div class="bg-glow bottom-right"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/flowboard-white-icon.png" alt="FlowBoard Icon"> FlowBoard
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="faq.html">Help & FAQ</a></li>
+                <li><a href="contact.html">Developer</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Legal <i class="ph-bold ph-caret-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="delete-account.html">Delete Account</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <a href="#download" class="btn btn-primary nav-btn">Get App</a>
+            <div class="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <h1>Track Progress.<br><span class="text-gradient">Achieve More.</span></h1>
+                    <p>Elevate your daily routines with advanced analytics, seamless tracking, and intelligent insights. Build lifetime momentum today.</p>
+                    <div class="hero-actions store-badges">
+                        <a href="#" class="store-badge">
+                            <i class="ph-fill ph-google-play-logo"></i>
+                            <div>
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal" style="transition-delay: 0.2s;">
+                    <div class="device-mockup" style="padding: 0; display: flex; flex-direction: column; background: #0A140E;">
+                        <div class="device-notch"></div>
+                        <div class="mockup-scroll-area" style="flex: 1; overflow-y: auto; padding: 24px 16px 80px 16px;">
+                            <!-- Calendar Section -->
+                            <div style="background: #112117; border-radius: 20px; padding: 16px; margin-top: 20px;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                                    <i class="ph-bold ph-caret-left" style="color: #a0b3a8;"></i>
+                                    <h3 style="font-size: 1.1rem; color: #fff; margin: 0;">May 2026</h3>
+                                    <i class="ph-bold ph-caret-right" style="color: #a0b3a8;"></i>
+                                </div>
+                                <div style="display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 0.75rem; color: #a0b3a8; margin-bottom: 10px;">
+                                    <div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div>
+                                </div>
+                                <!-- Mock Calendar Days -->
+                                <div style="display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; gap: 12px 0; font-size: 0.9rem; color: #fff;">
+                                    <div></div><div></div><div></div><div></div><div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>1</span><div style="width:4px;height:4px;background:transparent;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>2</span><div style="width:4px;height:4px;background:transparent;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>3</span><div style="width:4px;height:4px;background:transparent;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>4</span><div style="width:4px;height:4px;background:transparent;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>5</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><div style="background:#2ECC71;color:#0A140E;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-weight:bold;">6</div><div style="width:4px;height:4px;background:#0A140E;border-radius:50%;margin-top:2px;position:relative;top:-10px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>7</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>8</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>9</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>10</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>11</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>12</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>13</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>14</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>15</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>16</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>17</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>18</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>19</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>20</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>21</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>22</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>23</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>24</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>25</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>26</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>27</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>28</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>29</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>30</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                    <div style="display:flex;flex-direction:column;align-items:center;"><span>31</span><div style="width:4px;height:4px;background:#2ECC71;border-radius:50%;margin-top:2px;"></div></div>
+                                </div>
+                            </div>
+
+                            <!-- Habits Header -->
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin: 24px 0 16px;">
+                                <h2 style="font-size: 1.2rem;">All Habits</h2>
+                                <div style="display: flex; gap: 8px;">
+                                    <button style="background: rgba(46,204,113,0.1); color: #2ECC71; border: none; padding: 6px 12px; border-radius: 8px; font-size: 0.8rem; display: flex; align-items: center; gap: 4px;"><i class="ph-bold ph-plus"></i> Add Habit</button>
+                                    <button style="background: rgba(46,204,113,0.1); color: #2ECC71; border: none; padding: 6px 10px; border-radius: 8px;"><i class="ph-bold ph-list"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Habit List -->
+                            <div style="display: flex; flex-direction: column; gap: 12px;">
+                                <!-- Card 1 -->
+                                <div style="background: #112117; border-radius: 16px; padding: 16px; display: flex; align-items: center; justify-content: space-between;">
+                                    <div style="display: flex; align-items: center; gap: 16px;">
+                                        <div style="width: 40px; height: 40px; background: rgba(46,204,113,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #2ECC71;"><i class="ph-fill ph-book-open"></i></div>
+                                        <div>
+                                            <h4 style="font-size: 0.95rem; margin-bottom: 2px;">1hr NotesNest project</h4>
+                                            <p style="font-size: 0.75rem; color: #a0b3a8; margin: 0;">0 day streak</p>
+                                        </div>
+                                    </div>
+                                    <div style="width: 24px; height: 24px; border: 2px solid #a0b3a8; border-radius: 50%;"></div>
+                                </div>
+                                <!-- Card 2 -->
+                                <div style="background: #112117; border-radius: 16px; padding: 16px; display: flex; align-items: center; justify-content: space-between;">
+                                    <div style="display: flex; align-items: center; gap: 16px;">
+                                        <div style="width: 40px; height: 40px; background: rgba(46,204,113,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #2ECC71;"><i class="ph-fill ph-book-open"></i></div>
+                                        <div>
+                                            <h4 style="font-size: 0.95rem; margin-bottom: 2px;">1HR Flowboard</h4>
+                                            <p style="font-size: 0.75rem; color: #a0b3a8; margin: 0;">1 day streak</p>
+                                        </div>
+                                    </div>
+                                    <div style="width: 24px; height: 24px; background: #2ECC71; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0A140E;"><i class="ph-bold ph-check"></i></div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div style="background: #112117; border-radius: 16px; padding: 16px; display: flex; align-items: center; justify-content: space-between;">
+                                    <div style="display: flex; align-items: center; gap: 16px;">
+                                        <div style="width: 40px; height: 40px; background: rgba(46,204,113,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #2ECC71;"><i class="ph-fill ph-person"></i></div>
+                                        <div>
+                                            <h4 style="font-size: 0.95rem; margin-bottom: 2px;">Bathing</h4>
+                                            <p style="font-size: 0.75rem; color: #a0b3a8; margin: 0;">1 day streak</p>
+                                        </div>
+                                    </div>
+                                    <div style="width: 24px; height: 24px; background: #2ECC71; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #0A140E;"><i class="ph-bold ph-check"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Bottom Navbar Mockup -->
+                        <div style="height: 70px; background: #0A140E; border-top: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-around; align-items: center; padding-bottom: 10px; position: absolute; bottom: 0; width: 100%; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;">
+                            <div style="display: flex; flex-direction: column; align-items: center; color: #2ECC71; padding-top: 8px;"><i class="ph-fill ph-house" style="font-size: 1.4rem;"></i><span style="font-size: 0.6rem; font-weight: 600; margin-top: 4px;">HOME</span></div>
+                            <div style="display: flex; flex-direction: column; align-items: center; color: #a0b3a8; padding-top: 8px;"><i class="ph-fill ph-check-square-offset" style="font-size: 1.4rem;"></i><span style="font-size: 0.6rem; margin-top: 4px;">HABITS</span></div>
+                            <div style="display: flex; flex-direction: column; align-items: center; color: #a0b3a8; padding-top: 8px;"><i class="ph-fill ph-chart-line-up" style="font-size: 1.4rem;"></i><span style="font-size: 0.6rem; margin-top: 4px;">STATS</span></div>
+                            <div style="display: flex; flex-direction: column; align-items: center; color: #a0b3a8; padding-top: 8px;"><i class="ph-fill ph-user" style="font-size: 1.4rem;"></i><span style="font-size: 0.6rem; margin-top: 4px;">PROFILE</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features container">
+            <div class="section-header reveal">
+                <h2>Advanced Habit Tracking</h2>
+                <p>Everything you need to build consistency and hit your goals.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card reveal" style="transition-delay: 0.1s;">
+                    <div class="feature-icon"><i class="ph-fill ph-chart-line-up"></i></div>
+                    <h3>Detailed Statistics</h3>
+                    <p>Track your overall progress, weekly consistency, and lifetime momentum with beautiful, easy-to-read charts.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.2s;">
+                    <div class="feature-icon"><i class="ph-fill ph-calendar-check"></i></div>
+                    <h3>Daily Rituals</h3>
+                    <p>Organize your day into morning, afternoon, and evening rituals to streamline your focus and discipline.</p>
+                </div>
+                <div class="feature-card reveal" style="transition-delay: 0.3s;">
+                    <div class="feature-icon"><i class="ph-fill ph-moon-stars"></i></div>
+                    <h3>Dark Mode Optimized</h3>
+                    <p>Designed with a premium dark green aesthetic to reduce eye strain and look stunning in any environment.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container reveal">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="images/flowboard-white-icon.png" alt="FlowBoard Icon"> FlowBoard
+                    </a>
+                    <p>The most advanced way to update, track, and optimize your daily habits and screens.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="contact.html">About Developer</a></li>
+                        <li><a href="faq.html">Help & FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="delete-account.html">Delete Account</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <div class="social-links" style="justify-content: flex-start; margin-top: 0;">
+                        <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-github-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FlowBoard App. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
